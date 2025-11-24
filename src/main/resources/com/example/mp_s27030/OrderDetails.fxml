@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="800.0" prefWidth="800.0" stylesheets="@app-style.css" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mp_s27030.Controllers.OrderDetailsController">
+   <children>
+      <VBox alignment="TOP_CENTER" prefHeight="721.0" prefWidth="800.0">
+         <children>
+            <HBox prefHeight="200.0" prefWidth="800.0">
+               <children>
+                  <VBox maxHeight="200.0" prefHeight="200.0" prefWidth="396.0" spacing="2.0" stylesheets="@app-style.css">
+                     <children>
+                        <Label fx:id="OrderIDLabel" text="Label">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="StatusLabel" text="Label">
+                           <font>
+                              <Font size="16.0" />
+                           </font></Label>
+                        <Label fx:id="CreatedAtLabel" text="Label">
+                           <font>
+                              <Font size="16.0" />
+                           </font></Label>
+                        <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <Label text="TotalPrice :">
+                                 <font>
+                                    <Font size="16.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="totalPriceField" maxWidth="100.0" />
+                           </children>
+                        </HBox>
+                     </children>
+                     <padding>
+                        <Insets left="5.0" top="5.0" />
+                     </padding>
+                     <HBox.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </HBox.margin>
+                     <styleClass>
+                        <String fx:value="foreground" />
+                        <String fx:value="rounded" />
+                     </styleClass>
+                  </VBox>
+                  <VBox maxHeight="200.0" minHeight="200.0" prefHeight="200.0" prefWidth="400.0" spacing="2.0">
+                     <children>
+                        <Label fx:id="NameLabel" text="Label">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font></Label>
+                        <Label fx:id="EmailLabel" text="Label">
+                           <font>
+                              <Font size="16.0" />
+                           </font></Label>
+                        <Label fx:id="PhoneLabel" text="Label">
+                           <font>
+                              <Font size="16.0" />
+                           </font></Label>
+                        <Label fx:id="AddersLabel" text="Label">
+                           <font>
+                              <Font size="16.0" />
+                           </font></Label>
+                     </children>
+                     <padding>
+                        <Insets left="5.0" top="5.0" />
+                     </padding>
+                     <HBox.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </HBox.margin>
+                     <styleClass>
+                        <String fx:value="foreground" />
+                        <String fx:value="rounded" />
+                     </styleClass>
+                  </VBox>
+               </children>
+            </HBox>
+            <Label alignment="CENTER" contentDisplay="CENTER" text="Description :">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <TextArea fx:id="DescriptionTextArea" prefHeight="200.0" prefWidth="789.0" wrapText="true">
+               <VBox.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+               <font>
+                  <Font size="16.0" />
+               </font></TextArea>
+            <Label text="Items :">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <ListView fx:id="ItemList" prefHeight="230.0" prefWidth="789.0" styleClass="rounded">
+               <VBox.margin>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+            </ListView>
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" layoutY="724.0" maxHeight="75.0" prefHeight="75.0" prefWidth="800.0" spacing="500.0">
+         <children>
+            <Button fx:id="BackButton" mnemonicParsing="false" onAction="#goBack" styleClass="bigger-button" text="BACK" />
+            <Button fx:id="NextButton" mnemonicParsing="false" onAction="#renderOrderFinalizationWindow" styleClass="bigger-button" text="NEXT" />
+         </children></HBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="800.0" maxWidth="1200.0" prefHeight="800.0" prefWidth="1200.0" stylesheets="@app-style.css" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mp_s27030.Controllers.OrderFinalizationView">
+    <children>
+        <VBox prefHeight="800.0" prefWidth="1200.0">
+            <children>
+                <VBox alignment="TOP_CENTER" prefHeight="150.0" prefWidth="600.0">
+                    <children>
+                        <Label text="Order Description :">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                            <VBox.margin>
+                                <Insets left="5.0" top="5.0" />
+                            </VBox.margin>
+                        </Label>
+                        <TextArea fx:id="descriptionTextArea" maxHeight="800.0" maxWidth="800.0" prefHeight="117.0" prefWidth="810.0" wrapText="true">
+                            <VBox.margin>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </VBox.margin>
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                        </TextArea>
+                    </children>
+                </VBox>
+                <HBox alignment="CENTER" prefHeight="600.0" prefWidth="800.0" styleClass="rounded">
+                    <children>
+                        <VBox alignment="TOP_CENTER" prefHeight="392.0" prefWidth="550.0">
+                            <children>
+                                <Label text="Items in shop :">
+                                    <font>
+                                        <Font name="System Bold" size="16.0" />
+                                    </font>
+                                </Label>
+                                <ListView fx:id="SystemItemList" prefHeight="450.0" prefWidth="400.0" styleClass="rounded">
+                                    <VBox.margin>
+                                        <Insets top="5.0" />
+                                    </VBox.margin>
+                                </ListView>
+                                <VBox alignment="CENTER" prefHeight="100.0" prefWidth="100.0">
+                                    <children>
+                                        <Label text="Item type :">
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin></Label>
+                                        <ChoiceBox fx:id="itemClassMenuBox" prefWidth="150.0">
+                                            <VBox.margin>
+                                                <Insets top="5.0" />
+                                            </VBox.margin>
+                                        </ChoiceBox>
+                                        <Button fx:id="showItemDetailsButton" mnemonicParsing="false" onAction="#showDetails" text="Show details">
+                                            <VBox.margin>
+                                                <Insets top="5.0" />
+                                            </VBox.margin>
+                                        </Button>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </VBox>
+                        <VBox alignment="CENTER" prefHeight="392.0" prefWidth="100.0" spacing="20.0">
+                            <children>
+                                <Label text="Quantity :">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font></Label>
+                                <TextField fx:id="QuantityTextField" maxHeight="50.0" maxWidth="50.0" minWidth="80.0" />
+                                <Button fx:id="AddButton" minWidth="80.0" mnemonicParsing="false" onAction="#addToOrder" text="Add -&gt;" />
+                                <Button fx:id="removeButton" minWidth="80.0" mnemonicParsing="false" onAction="#removeFromOrder" text="&lt;- Remove" />
+                            </children>
+                        </VBox>
+                        <VBox alignment="TOP_CENTER" prefHeight="392.0" prefWidth="550.0">
+                            <children>
+                                <Label text="Items in order :">
+                                    <font>
+                                        <Font name="System Bold" size="16.0" />
+                                    </font>
+                                </Label>
+                                <ListView fx:id="OrderItemsList" minHeight="450.0" prefHeight="450.0" prefWidth="200.0" styleClass="rounded">
+                                    <VBox.margin>
+                                        <Insets top="5.0" />
+                                    </VBox.margin>
+                                </ListView>
+                                <VBox alignment="CENTER" prefHeight="100.0" prefWidth="100.0">
+                                    <children>
+                                        <Label text="Item type :">
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin></Label>
+                                        <ChoiceBox fx:id="ItemsInOrderClassMenuBox" prefWidth="150.0">
+                                            <VBox.margin>
+                                                <Insets top="5.0" />
+                                            </VBox.margin>
+                                        </ChoiceBox>
+                              <HBox alignment="CENTER" prefHeight="35.0" prefWidth="200.0" spacing="10.0">
+                                 <children>
+                                              <Label text="Total Price :" />
+                                              <TextField fx:id="TotalPriceTextField" maxWidth="100.0" prefHeight="25.0" prefWidth="100.0" />
+                                 </children>
+                              </HBox>
+                                    </children>
+                                    <VBox.margin>
+                                        <Insets top="5.0" />
+                                    </VBox.margin>
+                                </VBox>
+                            </children>
+                        </VBox>
+                    </children>
+                    <VBox.margin>
+                        <Insets left="5.0" right="5.0" />
+                    </VBox.margin>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+                </HBox>
+                <HBox alignment="CENTER" maxHeight="75.0" prefHeight="75.0" prefWidth="200.0" spacing="500.0">
+                    <children>
+                        <Button fx:id="backButton" mnemonicParsing="false" onAction="#goBack" styleClass="bigger-button" text="Back" />
+                        <Button fx:id="CompleteButton" mnemonicParsing="false" onAction="#completeOrder" styleClass="bigger-button" text="Complete" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
